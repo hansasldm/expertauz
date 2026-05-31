@@ -1,0 +1,105 @@
+.privacy-hero {
+    padding: 160px 40px 100px;
+    background: var(--gradient-hero);
+    text-align: center;
+    color: var(--white);
+}
+
+.privacy-hero__container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.privacy-hero__container h1 {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    font-weight: 800;
+    margin-bottom: 16px;
+    color: var(--white);
+}
+
+.privacy-hero__subtitle {
+    font-size: 1.15rem;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.7;
+    font-weight: 500;
+}
+
+.privacy-content__container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--white);
+    padding: 60px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border);
+    margin-top: -40px;
+}
+
+.privacy-intro {
+    color: var(--text);
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.privacy-block {
+    margin-bottom: 48px;
+}
+
+.privacy-block h2 {
+    font-size: 1.5rem;
+    color: var(--heading);
+    margin-bottom: 20px;
+    font-weight: 800;
+    position: relative;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--light-blue);
+}
+
+.privacy-block p {
+    color: var(--text);
+    line-height: 1.8;
+    margin-bottom: 16px;
+    font-size: 1.05rem;
+}
+
+.privacy-block ul {
+    padding-left: 24px;
+    margin-bottom: 16px;
+}
+
+.privacy-block li {
+    color: var(--text);
+    line-height: 1.8;
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+    list-style: disc;
+}
+
+.privacy-block strong {
+    color: var(--heading);
+    font-weight: 700;
+}
+
+.privacy-promise {
+    padding: 24px;
+    background: var(--light-blue);
+    border-left: 4px solid var(--accent);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    font-size: 1.05rem;
+    color: var(--heading);
+
+    margin-top: 24px;
+}
+
+@media (max-width:768px) {
+    .privacy-content__container {
+        padding: 30px 20px;
+        margin-top: 20px;
+        box-shadow: none;
+        border: none;
+    }
+
+    .privacy-hero {
+        padding: 120px 20px 60px;
+    }
+}

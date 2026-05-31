@@ -1,0 +1,1 @@
+﻿const fs=require('fs'); const html=fs.readFileSync('temp.html','utf8'); const matches = html.match(/(https?:\/\/[^\s\'"">]+\.(?:jpg|jpeg|png|webp|svg))/g); if(matches) console.log([...new Set(matches)].join('\n'));

@@ -1,0 +1,16 @@
+.pm-hero { padding:160px 40px 100px; background:var(--gradient-hero); text-align:center; color:var(--white); }
+.pm-hero__container { max-width:800px; margin:0 auto; }
+.pm-hero__container h1 { font-size:clamp(2rem,4vw,3rem); font-weight:800; margin-bottom:20px; color:var(--white); }
+.pm-hero__subtitle { font-size:1.1rem; color:rgba(255,255,255,0.8); max-width:600px; margin:0 auto 32px; line-height:1.7; }
+.pm-intro { padding:100px 40px; }
+.pm-intro__container { max-width:1280px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; }
+.pm-intro__container p { color:var(--text); line-height:1.8; margin-top:16px; }
+.pm-intro__image { border-radius:var(--radius-lg); box-shadow:var(--shadow-lg); width:100%; }
+.pm-benefits { padding:100px 40px; }
+.pm-benefits__grid { max-width:1280px; margin:0 auto; display:grid; grid-template-columns:repeat(3,1fr); gap:30px; }
+.pm-benefit-card { background:var(--white); padding:36px 28px; border-radius:var(--radius-md); border:1px solid var(--border); transition:all var(--transition-base); }
+.pm-benefit-card:hover { transform:translateY(-5px); box-shadow:var(--shadow-lg); border-color:var(--accent); }
+.pm-benefit-card__icon { font-size:2rem; margin-bottom:16px; }
+.pm-benefit-card__title { font-size:1.15rem; font-weight:700; color:var(--heading); margin-bottom:10px; }
+.pm-benefit-card__desc { color:var(--muted); line-height:1.6; }
+@media (max-width:992px) { .pm-intro__container, .pm-benefits__grid { grid-template-columns:1fr; } }

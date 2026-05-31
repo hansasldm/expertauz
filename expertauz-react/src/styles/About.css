@@ -1,0 +1,223 @@
+.about-hero {
+    padding: 160px 40px 100px;
+    background: var(--gradient-hero);
+}
+
+.about-hero__container {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.about-hero__content {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-hero__text {
+    color: var(--white);
+}
+
+.about-hero__container h1 {
+    font-size: clamp(2rem, 4vw, 2.7rem);
+    font-weight: 800;
+    color: var(--white);
+    margin-bottom: 16px;
+}
+
+.about-hero__subtitle {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.95);
+    margin-bottom: 10px;
+}
+
+.about-hero__desc {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.about-hero__image-wrap {
+    max-width: 520px;
+    width: 100%;
+    justify-self: end;
+}
+
+.about-hero__image {
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+}
+
+.about-story__container {
+    max-width: 980px;
+    margin: 0 auto;
+    display: block;
+}
+
+.about-story__content p {
+    color: var(--text);
+    line-height: 1.8;
+    font-size: 1.05rem;
+    margin-bottom: 16px;
+}
+
+.about-mission__container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.about-mission__card {
+    background: var(--white);
+    padding: 40px 30px;
+    border-radius: var(--radius-md);
+    border-left: 4px solid var(--accent);
+}
+
+.about-mission__card h2 {
+    font-size: 1.3rem;
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+
+.about-mission__card p {
+    color: var(--text);
+    line-height: 1.7;
+}
+
+.about-values__grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.about-values__card {
+    background: var(--light-grey);
+    padding: 30px 24px;
+    border-radius: var(--radius-md);
+    border-top: 3px solid var(--primary);
+    text-align: center;
+}
+
+.about-values__card h3 {
+    font-size: 1.1rem;
+    color: var(--heading);
+    margin-bottom: 12px;
+}
+
+.about-values__card p {
+    color: var(--text);
+    line-height: 1.6;
+    font-size: 0.92rem;
+}
+
+.about-different__grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.about-different__card {
+    background: var(--white);
+    padding: 30px 24px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    transition: all var(--transition-base);
+}
+
+.about-different__card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--accent);
+}
+
+.about-different__card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.about-different__card p {
+    color: var(--text);
+    line-height: 1.6;
+    font-size: 0.92rem;
+}
+
+.about-reach__pills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.about-reach__pill {
+    padding: 10px 24px;
+    background: transparent;
+    color: var(--primary);
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    border: 2px solid var(--primary);
+    font-size: 0.9rem;
+    transition: all var(--transition-fast);
+}
+
+.about-reach__pill:hover {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+.about-reach__note {
+    text-align: center;
+    margin-top: 28px;
+    color: var(--text);
+    font-size: 1rem;
+}
+
+@media (max-width:992px) {
+    .about-hero {
+        text-align: center;
+    }
+
+    .about-hero__content {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero__image-wrap {
+        justify-self: center;
+    }
+
+    .about-story__container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-mission__container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-values__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-different__grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width:576px) {
+    .about-values__grid {
+        grid-template-columns: 1fr;
+    }
+}
